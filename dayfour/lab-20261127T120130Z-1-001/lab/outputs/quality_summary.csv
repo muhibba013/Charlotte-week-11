@@ -1,0 +1,7 @@
+metric,value
+scada_input_rows,9
+las_input_rows,9
+output_rows,9
+missing_pressure_psi,1
+missing_flow_m3_h,1
+missing_temperature_c,0
