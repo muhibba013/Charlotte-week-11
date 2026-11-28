@@ -1,0 +1,2 @@
+sample_id,alcohol,malic_acid,color_intensity,proline,target,malic_acid_z_outlier,malic_acid_iqr_outlier,proline_z_outlier,proline_iqr_outlier,malic_acid_invalid,proline_invalid,proline_missing,review_needed
+WINE-013,13.75,1.73,5.6,-45.0,0,False,False,False,False,False,True,False,True

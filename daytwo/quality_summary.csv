@@ -1,0 +1,3 @@
+measurement,total_input,retained,quarantined,z_score_flags,iqr_flags
+malic_acid,178,177,1,1,4
+proline,178,177,1,1,1
