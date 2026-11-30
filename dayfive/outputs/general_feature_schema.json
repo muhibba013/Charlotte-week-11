@@ -1,0 +1,37 @@
+{
+  "columns": [
+    "numeric__mean_radius",
+    "numeric__mean_texture",
+    "numeric__mean_perimeter",
+    "numeric__mean_area",
+    "numeric__area_per_radius_sq",
+    "numeric__texture_perimeter_ratio",
+    "categorical__lab_site_EAST",
+    "categorical__lab_site_NORTH",
+    "categorical__lab_site_WEST",
+    "categorical__instrument_SCAN_A",
+    "categorical__instrument_SCAN_B",
+    "categorical__region_Region_1",
+    "categorical__region_Region_2",
+    "categorical__region_Region_3"
+  ],
+  "source": "Public-derived instructional dataset; see DATASET_CARD.md",
+  "metadata_join": "lab_site",
+  "excluded_records": 1,
+  "cleaning_decisions": [
+    "Records with non-positive mean_area excluded.",
+    "Missing numerical values imputed using training medians.",
+    "Missing categorical values imputed using training most frequent values.",
+    "Numerical features scaled using training data only.",
+    "Categorical features one-hot encoded.",
+    "IQR outlier candidates flagged, not automatically removed.",
+    "Invalid ratio denominators produce missing values before imputation."
+  ],
+  "split": {
+    "method": "train_test_split",
+    "test_size": 0.2,
+    "random_state": 42,
+    "train_count": 143,
+    "test_count": 36
+  }
+}
